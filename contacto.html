@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contacto · FORTZ</title>
+  <meta name="description" content="Sitio demo inspirado en la FORTZ de Buenos Aires, con secciones de servicios, locales, ofertas, mapa y contacto para trabajo práctico de UADE." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Volver al inicio de FORTZ">
+        <div class="logo-icon" aria-hidden="true"><span>GF</span></div>
+        <div class="logo-text">
+          <strong>FORTZ</strong>
+          <span>Av Acoyte 2245, CABA</span>
+        </div>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="index.html" class="nav-link"><span class="icon" aria-hidden="true">🏠</span><span>Inicio</span></a>
+        <a href="servicios.html" class="nav-link"><span class="icon" aria-hidden="true">🛠️</span><span>Servicios</span></a>
+        <a href="entretenimientos.html" class="nav-link"><span class="icon" aria-hidden="true">🎮</span><span>Entretenimientos</span></a>
+        <a href="locales.html" class="nav-link"><span class="icon" aria-hidden="true">🛍️</span><span>Locales</span></a>
+        <a href="ofertas.html" class="nav-link"><span class="icon" aria-hidden="true">💸</span><span>Ofertas</span></a>
+        <a href="gastronomia.html" class="nav-link"><span class="icon" aria-hidden="true">🍽️</span><span>Gastronomía</span></a>
+        <a href="contacto.html" class="nav-link active"><span class="icon" aria-hidden="true">✉️</span><span>Contacto</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-section" >
+
+      <div class="card">
+        <header class="card-header">
+          <div>
+            <h1 class="section-heading">Contacto y asistencia</h1>
+            <p class="section-description">
+              Escribinos a través del formulario o realizá una consulta rápida al asistente virtual.
+            </p>
+          </div>
+          <span class="badge"></span>
+        </header>
+        <div class="contact-grid">
+          <section aria-label="Formulario de contacto">
+            <form action="#" method="post">
+              <div class="form-field">
+                <label for="nombre">Nombre y apellido</label>
+                <input id="nombre" name="nombre" type="text" autocomplete="name" required />
+                <p class="helper-text">Campo obligatorio. Ingresá tu nombre tal como querés que te llamemos.</p>
+              </div>
+              <div class="form-field">
+                <label for="email">Correo electrónico</label>
+                <input id="email" name="email" type="email" autocomplete="email" required />
+                <p class="helper-text">No compartiremos tu correo con terceros sin tu consentimiento.</p>
+              </div>
+              <div class="form-field">
+                <label for="motivo">Motivo del contacto</label>
+                <select id="motivo" name="motivo">
+                  <option value="consulta">Consulta general</option>
+                  <option value="locales">Información sobre locales</option>
+                  <option value="ofertas">Ofertas y promociones</option>
+                  <option value="accesibilidad">Accesibilidad</option>
+                  <option value="otros">Otros</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+                <p class="helper-text">Intentá explicar tu consulta de forma clara para poder ayudarte mejor.</p>
+              </div>
+              <button type="submit" class="btn btn-primary">
+                <span aria-hidden="true">📨</span>
+                <span>Enviar mensaje</span>
+              </button>
+            </form>
+          </section>
+          <section aria-label="Chat bot de ayuda rápida" class="chatbot">
+            <div>
+              <h2 class="card-title" style="font-size:1rem;">
+                <span class="icon" aria-hidden="true">🤖</span>
+                <span>Asistente FORTZ</span>
+              </h2>
+              <p class="card-subtitle">
+                Hacé preguntas breves sobre horarios, acceso, locales u ofertas y el bot te responderá.
+            </div>
+            <div class="chat-window" id="chat-window" aria-live="polite">
+              <div class="chat-message bot">
+                ¡Hola! Soy el asistente virtual de FORTZ. Probá escribiendo, por ejemplo: 
+                <em>horarios</em>, <em>estacionamiento</em>, <em>locales</em> u <em>ofertas</em>.
+              </div>
+            </div>
+            <div class="chat-input-row">
+              <label class="sr-only" for="chat-input">Escribí tu consulta para el asistente</label>
+              <input id="chat-input" type="text" placeholder="Escribí tu mensaje y presioná Enter" />
+              <button type="button" class="btn btn-primary" id="chat-send-btn">
+                <span aria-hidden="true">➡️</span>
+                <span>Enviar</span>
+              </button>
+            </div>
+            <p class="helper-text">
+            </p>
+          </section>
+        </div>
+      </div>
+
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <span>Derechos reservados</span>
+      
+    </div>
+  </footer>
+  <script src="script.js"></script>
+<button id="scroll-top-btn">↑</button>
+</body>
+</html>

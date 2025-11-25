@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Locales · FORTZ</title>
+  <meta name="description" content="Locales vinculados al proyecto de FORTZ, con plano simplificado, buscador y enlaces a sitios individuales." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Volver al inicio de FORTZ">
+        <div class="logo-icon" aria-hidden="true"><span>GF</span></div>
+        <div class="logo-text">
+          <strong>FORTZ</strong>
+          <span>Av Acoyte 2245, CABA</span>
+        </div>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="index.html" class="nav-link"><span class="icon" aria-hidden="true">🏠</span><span>Inicio</span></a>
+        <a href="servicios.html" class="nav-link"><span class="icon" aria-hidden="true">🛠️</span><span>Servicios</span></a>
+        <a href="entretenimientos.html" class="nav-link"><span class="icon" aria-hidden="true">🎮</span><span>Entretenimientos</span></a>
+        <a href="locales.html" class="nav-link active"><span class="icon" aria-hidden="true">🛍️</span><span>Locales</span></a>
+        <a href="ofertas.html" class="nav-link"><span class="icon" aria-hidden="true">💸</span><span>Ofertas</span></a>
+        <a href="gastronomia.html" class="nav-link"><span class="icon" aria-hidden="true">🍽️</span><span>Gastronomía</span></a>
+        <a href="contacto.html" class="nav-link"><span class="icon" aria-hidden="true">✉️</span><span>Contacto</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-section">
+
+      <div class="card">
+        <header class="card-header">
+          <div>
+            <h1 class="section-heading">Locales conectados</h1>
+            <p class="section-description">
+              Estos son dos locales principales vinculados al proyecto, con acceso directo a su sitio individual. Podés usar el buscador para encontrarlos por nombre.
+            </p>
+          </div>
+          <span class="badge"></span>
+        </header>
+        <div class="locales-layout">
+          <section aria-label="Buscador y listado de locales">
+            <div class="search-box">
+              <span aria-hidden="true">🔍</span>
+              <input 
+                type="text" 
+                id="buscador-locales" 
+                placeholder="Escribí el nombre de un local (ej: Casa Arturo, Stilo.fin)" 
+                aria-label="Buscador de locales por nombre" />
+            </div>
+            <p class="search-hint">
+              El buscador filtra los locales dinámicamente.
+            
+<div class="grid grid-3" aria-label="Locales de referencia">
+  <article class="food-card">
+    <img src="casa-arturo-front.jpg" alt="Frente del local Casa Arturo" style="width:100%;border-radius:0.9rem;margin-bottom:0.6rem;">
+    <h2>Casa Arturo</h2>
+    <p class="card-tagline">Relojería y accesorios</p>
+    <p>
+      Local especializado en relojería, pilas, mallas y servicio técnico, ideal para quienes buscan productos y asesoramiento experto.
+    </p>
+    <a href="https://laratzeranian.github.io/LocalComercialCasaArturo/" target="_blank" rel="noopener noreferrer" class="pill">
+      <span aria-hidden="true">🌐</span> Ver sitio individual
+    </a>
+  </article>
+  <article class="food-card">
+    <img src="stilo-front.jpg" alt="Frente del local Stilo.fin" style="width:100%;border-radius:0.9rem;margin-bottom:0.6rem;">
+    <h2>Stilo.fin</h2>
+    <p class="card-tagline">Moda y estilo</p>
+    <p>
+      Local de indumentaria y estilo, pensado para sumar una propuesta de moda al recorrido por la galería FORTZ.
+    </p>
+    <a href="https://juancruzforna.github.io/Stilo.fin/" target="_blank" rel="noopener noreferrer" class="pill">
+      <span aria-hidden="true">🌐</span> Ver sitio individual
+    </a>
+  </article>
+</div>
+</section>
+          
+        </div>
+      </div>
+
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <span>Derechos reservados</span>
+      
+    </div>
+  </footer>
+  <script src="script.js"></script>
+<button id="scroll-top-btn">↑</button>
+</body>
+</html>

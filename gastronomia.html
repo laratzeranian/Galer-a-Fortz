@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gastronomía · FORTZ</title>
+  <meta name="description" content="Opciones gastronómicas vinculadas a la zona de FORTZ: comida rápida, café y dulces." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" aria-label="Volver al inicio de FORTZ">
+        <div class="logo-icon" aria-hidden="true"><span>GF</span></div>
+        <div class="logo-text">
+          <strong>FORTZ</strong>
+          <span>Av Acoyte 2245, CABA</span>
+        </div>
+      </a>
+      <nav aria-label="Navegación principal">
+        <a href="index.html" class="nav-link"><span class="icon" aria-hidden="true">🏠</span><span>Inicio</span></a>
+        <a href="servicios.html" class="nav-link"><span class="icon" aria-hidden="true">🛠️</span><span>Servicios</span></a>
+        <a href="entretenimientos.html" class="nav-link"><span class="icon" aria-hidden="true">🎮</span><span>Entretenimientos</span></a>
+        <a href="locales.html" class="nav-link"><span class="icon" aria-hidden="true">🛍️</span><span>Locales</span></a>
+        <a href="ofertas.html" class="nav-link"><span class="icon" aria-hidden="true">💸</span><span>Ofertas</span></a>
+        <a href="gastronomia.html" class="nav-link active"><span class="icon" aria-hidden="true">🍽️</span><span>Gastronomía</span></a>
+        <a href="contacto.html" class="nav-link"><span class="icon" aria-hidden="true">✉️</span><span>Contacto</span></a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="page-section">
+      <div class="card">
+        <header class="card-header">
+          <div>
+            <h1 class="section-heading">Gastronomía en la zona</h1>
+            <p class="section-description">
+              Estas son tres opciones gastronómicas cercanas al área de FORTZ que combinan comida rápida,
+              café de especialidad y dulces.
+            </p>
+          </div>
+          <span class="badge"></span>
+        </header>
+        <div class="grid grid-3" aria-label="Locales gastronómicos">
+          <article class="food-card">
+            <img src="mcdonalds.jpg" alt="Frente de McDonald's" style="width:100%;border-radius:0.9rem;margin-bottom:0.6rem;">
+            <h2>McDonald's</h2>
+            <p class="card-tagline">Comida rápida</p>
+            <p>
+              Opción clásica de fast food con hamburguesas, papas, combos y cafetería. Ideal para una comida rápida durante el recorrido tecnológico.
+            </p>
+            <span class="pill"><span aria-hidden="true">🍔</span>Fast food</span>
+          </article>
+          <article class="food-card">
+            <img src="starbucks.jpg" alt="Frente de Starbucks Coffee" style="width:100%;border-radius:0.9rem;margin-bottom:0.6rem;">
+            <h2>Starbucks</h2>
+            <p class="card-tagline">Café y pastelería</p>
+            <p>
+              Cafetería con variedad de bebidas calientes y frías, más opciones dulces y saladas para sentarse a trabajar o descansar.
+            </p>
+            <span class="pill"><span aria-hidden="true">☕</span>Café & snack</span>
+          </article>
+          <article class="food-card">
+            <img src="open-candy.jpg" alt="Puesto de Open Candy con golosinas" style="width:100%;border-radius:0.9rem;margin-bottom:0.6rem;">
+            <h2>Open Candy</h2>
+            <p class="card-tagline">Golosinas y candy bar</p>
+            <p>
+              Isla de golosinas por peso con gran variedad de colores y sabores, ideal para complementar la salida con algo dulce.
+            </p>
+            <span class="pill"><span aria-hidden="true">🍬</span>Dulces</span>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="footer-inner">
+      <span>Derechos reservados</span>
+    </div>
+  </footer>
+  <button id="scroll-top-btn">↑</button>
+  <script src="script.js"></script>
+</body>
+</html>
